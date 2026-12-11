@@ -83,7 +83,7 @@ fn_002_recode_var = function(dat_in){
     mutate(setting = factor(setting,
                             levels = c("Inpatient", "Outpatient","Both", "Other"))) %>% 
     # checked -> true/false
-    mutate(across(starts_with("type_ai_technologies__"), ~ .x=="Checked")) %>% 
+    mutate(across(starts_with("type_ai_technologies__"), ~ .x=="Checked")) %>% # no longer used in analyses (REDcap error)
     mutate(across(starts_with("how_acquire_skills___"), ~ .x=="Checked")) %>% 
     mutate(across(starts_with("goals_ai_pro_use"), ~ .x=="Checked")) %>% 
     mutate(across(starts_with("reason_no_ai"), ~ .x=="Checked")) %>% 
